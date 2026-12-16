@@ -5,11 +5,8 @@
 📊 Banco de Dados e Análise de Dados
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iuri-fernandes-65485930b/)
-
----
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iuri_fernx/)
 
---
 ## 👨‍💻 Sobre mim
 🎓 Sou estudante de Bacharelado em Sistemas de Informação no **IFSP**, com interesse em **Análise e Ciência de Dados**, desenvolvimento de software e tecnologia.
 
