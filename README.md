@@ -1,23 +1,24 @@
 # Iuri Fernandes
 
-** Sistemas de Informação | Desenvolvimento, Dados e Front End
-
-
+🎓 Sistemas de Informação
+💻 Desenvolvimento de Software | Front-End
+📊 Banco de Dados e Análise de Dados
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iuri-fernandes-65485930b/)
 
 ---
 
 ## 👨‍💻 Sobre mim
+🎓 Sou estudante de Bacharelado em Sistemas de Informação no **IFSP**, com interesse em **Análise e Ciência de Dados**, desenvolvimento de software e tecnologia.
 
-Sou estudante do **Xº semestre de SEU CURSO na SUA INSTITUIÇÃO**.
+Tenho experiência prática em **suporte técnico** e no desenvolvimento de sistemas utilizando **Java**, incluindo integração com bancos de dados. Também possuo conhecimentos em **SQL, Python, JavaScript, HTML e CSS**.
 
-Tenho interesse em ÁREA 1, ÁREA 2 e ÁREA 3.
+Busco uma oportunidade de **estágio** que me permita aplicar e expandir meus conhecimentos, desenvolver novas habilidades e contribuir com soluções tecnológicas, especialmente nas áreas de dados e desenvolvimento.
 
-Durante minha formação, desenvolvi projetos envolvendo TIPOS DE PROJETO.
-
-📍 Votuporanga - SP
-🎯 Buscando oportunidade de estágio, principalmente na área de dados
+📍 Votuporanga - SP / Sebastianópolis do Sul - SP
+<div align="center">
+  <img src="https://img.shields.io/badge/🎯_Buscando_oportunidade_de_estágio-2E8B57?    style=for-the-badge&labelColor=1F2937" />
+</div>
 
 ---
 
@@ -28,6 +29,7 @@ Durante minha formação, desenvolvi projetos envolvendo TIPOS DE PROJETO.
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### Desenvolvimento
 
@@ -39,6 +41,12 @@ Durante minha formação, desenvolvi projetos envolvendo TIPOS DE PROJETO.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### 📊 Ferramentas de Produtividade
+
+![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
 
 ---
 
