@@ -1,6 +1,6 @@
 # Iuri Fernandes
 
-** Sistemas de Informação | SUAS ÁREAS DE INTERESSE**
+** Sistemas de Informação | Desenvolvimento, Dados e Front End
 
 
 
