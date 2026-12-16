@@ -15,10 +15,7 @@ Tenho experiência prática em **suporte técnico** e no desenvolvimento de sist
 Busco uma oportunidade de **estágio** que me permita aplicar e expandir meus conhecimentos, desenvolver novas habilidades e contribuir com soluções tecnológicas, especialmente nas áreas de dados e desenvolvimento.
 
 📍 Votuporanga - SP / Sebastianópolis do Sul - SP
-
-<div align="center">
-  <img src="https://img.shields.io/badge/🎯_Buscando_oportunidade_de_estágio-2E8B57?    style=for-the-badge&labelColor=1F2937" />
-</div>
+🎯 Buscando Oportunidade de Estágio (remoto ou presencial)
 
 ---
 
@@ -47,6 +44,7 @@ Busco uma oportunidade de **estágio** que me permita aplicar e expandir meus co
 ![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Microsoft PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 
 ---
 
