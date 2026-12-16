@@ -64,7 +64,7 @@ Fevereiro 2025 - Dezembro 2028
 
 ## 📫 Contato
 
-- 💼 [LinkedIn](https://linkedin.com/in/SEU_LINKEDIN)
+- 💼 [LinkedIn](https://www.linkedin.com/in/iuri-fernandes-65485930b/)
 - 🌐 [Portfólio](https://SEU_USUARIO.github.io/SEU_PORTFOLIO/)
 - 📧 iurifernsndesricardo@gmail.com
 - 📍 Votuporanga - SP, Brasil
