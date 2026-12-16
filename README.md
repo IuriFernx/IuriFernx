@@ -1,4 +1,72 @@
-## Hi there 👋
+# Iuri Fernandes
+
+** Sistemas de Informação | SUAS ÁREAS DE INTERESSE**
+
+
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iuri-fernandes-65485930b/)
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou estudante do **Xº semestre de SEU CURSO na SUA INSTITUIÇÃO**.
+
+Tenho interesse em ÁREA 1, ÁREA 2 e ÁREA 3.
+
+Durante minha formação, desenvolvi projetos envolvendo TIPOS DE PROJETO.
+
+📍 Votuporanga - SP
+🎯 Buscando oportunidade de estágio, principalmente na área de dados
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+### Linguagens
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### Desenvolvimento
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+
+### Banco de Dados e Ferramentas
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## 📈 Estatísticas do GitHub
+
+![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
+
+---
+
+## 🎓 Formação Acadêmica
+
+Sistemas de Informação
+Instituto Federal São Paulo
+Fevereiro 2025 - Dezembro 2028
+
+---
+
+## 📫 Contato
+
+- 💼 [LinkedIn](https://linkedin.com/in/SEU_LINKEDIN)
+- 🌐 [Portfólio](https://SEU_USUARIO.github.io/SEU_PORTFOLIO/)
+- 📧 iurifernsndesricardo@gmail.com
+- 📍 Votuporanga - SP, Brasil
+- 📍 Sebastianópolis do Sul - SP, Brasil
+
+---
+
+**Aberto a oportunidades na área de tecnologia.**
 
 <!--
 **IuriFernx/IuriFernx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
