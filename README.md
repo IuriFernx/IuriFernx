@@ -44,7 +44,7 @@ Durante minha formação, desenvolvi projetos envolvendo TIPOS DE PROJETO.
 
 ## 📈 Estatísticas do GitHub
 
-![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
+![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=IuriFernx&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
 
 ---
 
