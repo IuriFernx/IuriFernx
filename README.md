@@ -48,12 +48,6 @@ Busco uma oportunidade de **estágio** que me permita aplicar e expandir meus co
 
 ---
 
-## 📈 Estatísticas do GitHub
-
-![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=IuriFernx&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
-
----
-
 ## 🎓 Formação Acadêmica
 
 Sistemas de Informação
